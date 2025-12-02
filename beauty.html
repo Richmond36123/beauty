@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glamour Essence | Premium Beauty Solutions</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+</style>
+</head>
+<body>
+    <!-- Top Navigation Bar -->
+    <nav class="topnav" id="myTopnav">
+        <a href="#home" class="logo">Glamour<span>Essence</span></a>
+        <a href="#home" class="active" onclick="showPage('home')"><i class="fas fa-home"></i> Home</a>
+        <a href="#products" onclick="showPage('products')"><i class="fas fa-spa"></i> Products</a>
+        <a href="#services" onclick="showPage('services')"><i class="fas fa-concierge-bell"></i> Services</a>
+        <a href="#about" onclick="showPage('about')"><i class="fas fa-heart"></i> About Us</a>
+        <a href="#contact" onclick="showPage('contact')"><i class="fas fa-envelope"></i> Contact</a>
+        <a href="javascript:void(0);" class="icon" onclick="toggleNav()">
+            <i class="fa fa-bars"></i>
+        </a>
+    </nav>
+
+    <!-- Home Page -->
+    <div id="home" class="page active">
+        <header class="page-header">
+            <h1>Glamour Essence Beauty</h1>
+            <p>Discover your inner radiance with our premium beauty products and services. Where science meets beauty for stunning results.</p>
+        </header>
+        
+        <section>
+            <h2>Welcome to Glamour Essence</h2>
+            <p>At Glamour Essence, we believe beauty is an expression of your unique self. Our products are crafted with the finest ingredients, backed by scientific research, to help you look and feel your best.</p>
+            
+            <div class="beauty-highlight">
+                <h3>✨ Our Beauty Philosophy</h3>
+                <p>We combine nature's best ingredients with cutting-edge technology to create effective beauty solutions that are safe, sustainable, and deliver visible results.</p>
+            </div>
+            
+            <div class="card-container">
+                <article class="card">
+                    <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Natural Beauty Products" class="card-img">
+                    <div class="card-content">
+                        <h3>Natural Ingredients</h3>
+                        <p>Our products are formulated with organic, sustainably sourced ingredients that are gentle on your skin and the environment.</p>
+                        <a href="#products" onclick="showPage('products')" class="btn">Explore Products</a>
+                    </div>
+                </article>
+                
+                <article class="card">
+                    <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Beauty Services" class="card-img">
+                    <div class="card-content">
+                        <h3>Expert Services</h3>
+                        <p>Our certified beauty specialists provide personalized treatments to enhance your natural beauty and address your unique needs.</p>
+                        <a href="#services" onclick="showPage('services')" class="btn">View Services</a>
+                    </div>
+                </article>
+                
+                <article class="card">
+                    <img src="https://images.unsplash.com/photo-1596703923338-48f1c07e4f2e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Skincare Routine" class="card-img">
+                    <div class="card-content">
+                        <h3>Personalized Care</h3>
+                        <p>We create customized beauty routines based on your skin type, concerns, and lifestyle for optimal results.</p>
+                        <a href="#contact" onclick="showPage('contact')" class="btn">Get Consultation</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </div>
+
+    <!-- Products Page -->
+    <div id="products" class="page">
+        <header class="page-header">
+            <h1>Our Premium Products</h1>
+            <p>Explore our carefully curated collection of beauty products designed for all skin types and concerns.</p>
+        </header>
+        
+        <section>
+            <h2>Beauty Products Collection</h2>
+            <p>We offer a comprehensive range of beauty products, from skincare essentials to makeup must-haves. All our products are cruelty-free and formulated without harmful chemicals.</p>
+            
+            <!-- Table with product information -->
+            <table>
+                <thead>
+                    <tr>
+                        <th>Product Name</th>
+                        <th>Category</th>
+                        <th>Key Ingredients</th>
+                        <th>Size</th>
+                        <th>Price</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Radiant Glow Serum</td>
+                        <td>Skincare</td>
+                        <td>Vitamin C, Hyaluronic Acid</td>
+                        <td>30ml</td>
+                        <td><span class="price-tag">$42.99</span></td>
+                    </tr>
+                    <tr>
+                        <td>Hydra-Fix Moisturizer</td>
+                        <td>Skincare</td>
+                        <td>Ceramides, Squalane</td>
+                        <td>50ml</td>
+                        <td><span class="price-tag">$36.50</span></td>
+                    </tr>
+                    <tr>
+                        <td>Pure Clay Detox Mask</td>
+                        <td>Skincare</td>
+                        <td>Bentonite Clay, Charcoal</td>
+                        <td>75ml</td>
+                        <td><span class="price-tag">$28.75</span></td>
+                    </tr>
+                    <tr>
+                        <td>Lash Volume Mascara</td>
+                        <td>Makeup</td>
+                        <td>Biotin, Vitamin E</td>
+                        <td>10ml</td>
+                        <td><span class="price-tag">$24.99</span></td>
+                    </tr>
+                    <tr>
+                        <td>Matte Liquid Lipstick</td>
+                        <td>Makeup</td>
+                        <td>Jojoba Oil, Shea Butter</td>
+                        <td>5ml</td>
+                        <td><span class="price-tag">$19.99</span></td>
+                    </tr>
+                    <tr>
+                        <td>Sun Shield SPF 50</td>
+                        <td>Sun Protection</td>
+                        <td>Zinc Oxide, Green Tea Extract</td>
+                        <td>100ml</td>
+                        <td><span class="price-tag">$32.50</span></td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <div class="beauty-highlight">
+                <h3>🌟 Our Product Guarantee</h3>
+                <p>All our products come with a 30-day satisfaction guarantee. If you're not completely happy with your purchase, we offer a full refund.</p>
+            </div>
+            
+            <h3>Best Sellers</h3>
+            <ol>
+                <li>Radiant Glow Serum - Our #1 selling serum for brightening and hydration</li>
+                <li>Hydra-Fix Moisturizer - Perfect for all skin types, provides 24-hour moisture</li>
+                <li>Pure Clay Detox Mask - Deep cleansing formula for clear, radiant skin</li>
+                <li>Sun Shield SPF 50 - Lightweight, non-greasy daily sun protection</li>
+                <li>Lash Volume Mascara - Clump-free formula for dramatic lashes</li>
+            </ol>
+        </section>
+    </div>
+
+    <!-- Services Page -->
+    <div id="services" class="page">
+        <header class="page-header">
+            <h1>Beauty Services</h1>
+            <p>Experience luxury beauty treatments performed by our certified experts in a relaxing, elegant environment.</p>
+        </header>
+        
+        <section>
+            <h2>Our Premium Services</h2>
+            <p>We offer a wide range of beauty services tailored to your individual needs. Each treatment is performed by our highly trained specialists using premium products.</p>
+            
+            <div class="card-container">
+                <article class="card">
+                    <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Facial Treatment" class="card-img">
+                    <div class="card-content">
+                        <h3>Luxury Facial Treatments</h3>
+                        <p>Customized facials designed to address your specific skin concerns using our premium product line.</p>
+                        <ul>
+                            <li>Hydrating Facial - 60 min</li>
+                            <li>Anti-Aging Treatment - 75 min</li>
+                            <li>Deep Cleansing Facial - 60 min</li>
+                            <li>Brightening Treatment - 70 min</li>
+                        </ul>
+                        <a href="#contact" onclick="showPage('contact')" class="btn">Book Now</a>
+                    </div>
+                </article>
+                
+                <article class="card">
+                    <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Makeup Service" class="card-img">
+                    <div class="card-content">
+                        <h3>Professional Makeup</h3>
+                        <p>From natural day looks to glamorous evening styles, our makeup artists will enhance your features.</p>
+                        <ul>
+                            <li>Bridal Makeup</li>
+                            <li>Special Occasion</li>
+                            <li>Editorial Makeup</li>
+                            <li>Makeup Lessons</li>
+                        </ul>
+<a href="#contact" onclick="showPage('contact')" class="btn">Book Now</a>
+                    </div>
+                </article>
+            </div>
+            
+            <div class="testimonial">
+                <h3>Client Testimonial</h3>
+                <div class="rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p>"The hydrating facial transformed my skin! It's never looked so radiant and healthy. The esthetician was incredibly knowledgeable and took the time to understand my skin concerns."</p>
+                <p><strong>- Sarah M.</strong></p>
+            </div>
+        </section>
+    </div>
+
+    <!-- About Us Page -->
+    <div id="about" class="page">
+        <header class="page-header">
+            <h1>About Glamour Essence</h1>
+            <p>Our story, values, and commitment to redefining beauty standards since 2010.</p>
+        </header>
+        
+        <section>
+            <h2>Our Story</h2>
+            <p>Founded in 2010 by beauty expert Elena Rodriguez, Glamour Essence began as a small boutique offering personalized beauty consultations. Today, we've grown into a trusted brand with products in over 50 countries and luxury spas in major cities worldwide.</p>
+            
+            <div class="beauty-highlight">
+                <h3>💖 Our Mission</h3>
+                <p>To empower individuals to embrace their unique beauty through effective, safe products and personalized services that promote confidence and self-expression.</p>
+            </div>
+            
+            <h3>Our Core Values</h3>
+            <ul>
+                <li><strong>Quality:</strong> We never compromise on ingredient quality or product efficacy</li>
+                <li><strong>Sustainability:</strong> We're committed to eco-friendly practices and packaging</li>
+                <li><strong>Inclusivity:</strong> Beauty comes in all forms, and our products are for everyone</li>
+                <li><strong>Innovation:</strong> We continuously research to bring you cutting-edge beauty solutions</li>
+                <li><strong>Transparency:</strong> We clearly list all ingredients and their benefits</li>
+            </ul>
+            
+            <h3>Our Achievements</h3>
+            <ol>
+                <li>2015 - Winner of "Best New Skincare Line" at Global Beauty Awards</li>
+                <li>2018 - Certified Cruelty-Free by Leaping Bunny organization</li>
+                <li>2020 - Launched our sustainability initiative "Beautiful Planet"</li>
+                <li>2022 - Opened our 50th flagship spa in Paris</li>
+                <li>2023 - Reached 1 million satisfied customers worldwide</li>
+            </ol>
+        </section>
+    </div>
+
+    <!-- Contact Page -->
+    <div id="contact" class="page">
+        <header class="page-header">
+            <h1>Contact Us</h1>
+            <p>Get in touch with our beauty consultants for personalized recommendations or visit our flagship spa.</p>
+        </header>
+        
+        <section>
+            <h2>Get in Touch</h2>
+            <p>We'd love to hear from you! Whether you have questions about our products, need skincare advice, or want to book an appointment, our team is here to help.</p>
+            
+            <div class="card-container">
+                <div class="card">
+                    <div class="card-content">
+                        <h3><i class="fas fa-map-marker-alt"></i> Visit Our Spa</h3>
+                        <address>
+                            <p><strong>Glamour Essence Flagship Spa</strong></p>
+                            <p>123 Beauty Avenue</p>
+                            <p>New York, NY 10001</p>
+                            <p>United States</p>
+                        </address>
+                        <p><strong>Hours:</strong> Monday-Saturday: 9am-8pm, Sunday: 10am-6pm</p>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-content">
+                        <h3><i class="fas fa-phone"></i> Contact Information</h3>
+                        <p><strong>Phone:</strong> <a href="tel:+18005551234">1-800-555-1234</a></p>
+                        <p><strong>Email:</strong> <a href="mailto:info@glamouressence.com">info@glamouressence.com</a></p>
+                        <p><strong>Customer Service:</strong> Available 24/7 via chat on our website</p>
+                        <div class="social-icons">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fab fa-tiktok"></i></a>
+                            <a href="#"><i class="fab fa-pinterest"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <h3>Book a Consultation</h3>
+            <form style="margin-top: 20px;">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px;">
+                    <div>
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; margin-top: 8px;">
+                    </div>
+                    <div>
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; margin-top: 8px;">
+                    </div>
+                </div>
+                
+                <div style="margin-bottom: 20px;">
+                    <label for="service">Service Interest</label>
+                    <select id="service" style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; margin-top: 8px;">
+                        <option value="">Select a service</option>
+                        <option value="facial">Facial Treatment</option>
+                        <option value="makeup">Makeup Service</option>
+                        <option value="consultation">Skincare Consultation</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                
+                <div style="margin-bottom: 20px;">
+                    <label for="message">Message *</label>
+                    <textarea id="message" rows="5" style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; margin-top: 8px;"></textarea>
+                </div>
+                
+                <button type="submit" class="btn">Send Message</button>
+                <button type="reset" class="btn btn-outline">Clear Form</button>
+            </form>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2023 Glamour Essence Beauty. All rights reserved.</p>
+        <p>Beauty that's effective, ethical, and empowering.</p>
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-tiktok"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+            <a href="#"><i class="fab fa-pinterest"></i></a>
+        </div>
+        <p>This website uses HTML5, CSS3, and JavaScript to demonstrate web development skills.</p>
+    </footer>
+
+    <script>
+        // Function to show specific page and hide others
+        function showPage(pageId) {
+            // Hide all pages
+            const pages = document.querySelectorAll('.page');
+            pages.forEach(page => {
+                page.classList.remove('active');
+            });
+            
+            // Show selected page
+            document.getElementById(pageId).classList.add('active');
+            
+            // Update active nav link
+            const navLinks = document.querySelectorAll('.topnav a');
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${pageId}`) {
+                    link.classList.add('active');
+                }
+            });
+            
+            // Close responsive menu if open
+            const topnav = document.getElementById("myTopnav");
+            if (topnav.classList.contains('responsive')) {
+                topnav.classList.remove('responsive');
+            }
+        }
+        
+        // Toggle responsive navigation
+        function toggleNav() {
+            const topnav = document.getElementById("myTopnav");
+            topnav.classList.toggle("responsive");
+        }
+        
+        // Form submission handler
+        document.addEventListener('DOMContentLoaded', function() {
+            const form = document.querySelector('form');
+            if (form) {
+                form.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    alert('Thank you for your message! Our beauty consultant will contact you within 24 hours.');
+                    form.reset();
+                });
+            }
+        });
+    </script>
+</body>
+</html>
+
